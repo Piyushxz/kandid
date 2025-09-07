@@ -1,9 +1,10 @@
 "use client"
 
-import { ReactNode, useState } from "react"
+import { ReactNode } from "react"
 import { Sidebar } from "@/components/sidebar"
 import { Header } from "@/components/header"
 import { cn } from "@/lib/utils"
+import { useUIStore } from "@/lib/stores/ui-store"
 
 interface AppLayoutProps {
   children: ReactNode
@@ -11,17 +12,17 @@ interface AppLayoutProps {
 }
 
 export function AppLayout({ children, className }: AppLayoutProps) {
-  const [collapsed, setCollapsed] = useState(false)
+  const { sidebarCollapsed, setSidebarCollapsed } = useUIStore()
 
   return (
     <div className="flex h-screen bg-background">
       {/* Sidebar */}
-      <Sidebar collapsed={collapsed} setCollapsed={setCollapsed} />
+      <Sidebar collapsed={sidebarCollapsed} setCollapsed={setSidebarCollapsed} />
       
       {/* Main Content Area */}
       <div className="flex flex-1 flex-col overflow-hidden">
         {/* Header */}
-        <Header collapsed={collapsed} setCollapsed={setCollapsed} />
+        <Header collapsed={sidebarCollapsed} setCollapsed={setSidebarCollapsed} />
         
         {/* Main Content */}
         <main className={cn("flex-1 overflow-auto p-6", className)}>

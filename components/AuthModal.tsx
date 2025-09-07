@@ -91,7 +91,7 @@ export const AuthModal = ({ open, onOpenChange }: AuthModalProps) => {
     
     return (
         <div 
-            className="fixed inset-0 z-50 backdrop-blur-md backdrop-saturate-150 bg-overlay/30 transition-opacity data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0"
+            className="fixed inset-0 z-50 backdrop-blur-xs bg-overlay/30 transition-opacity "
             onClick={(e) => {
                 if (e.target === e.currentTarget) {
                     onOpenChange(false);
@@ -152,17 +152,18 @@ export const AuthModal = ({ open, onOpenChange }: AuthModalProps) => {
 
                                      {/* Email Login Button */}
                                      <Button 
-                                         onClick={() => setCurrentView('email-login')}
-                                         disabled={isLoading}
-                                         className="inline-flex select-none items-center justify-center gap-2 whitespace-nowrap font-medium text-sm transition-all duration-200 ease-in-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 rounded-3xl border border-primary/20 bg-gradient-to-b from-primary to-primary/95 shadow-lg shadow-primary/25 hover:from-primary/95 hover:to-primary/90 hover:shadow-primary/30 hover:shadow-xl h-10 px-6 py-2.5 w-full bg-primary text-primary-foreground hover:bg-primary/90"
-                                     >
+                                        onClick={() => setCurrentView('email-login')}
+                                        disabled={isLoading}
+                                        className="inline-flex select-none items-center justify-center gap-2 whitespace-nowrap font-medium text-sm transition-all duration-200 ease-in-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 focus-visible:ring-offset-background active:scale-[0.98] disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 rounded-3xl border border-blue-500/20 bg-gradient-to-b from-blue-500 to-blue-600 shadow-lg shadow-blue-500/25 hover:from-blue-600 hover:to-blue-700 hover:shadow-blue-500/30 hover:shadow-xl h-10 px-6 py-2.5 w-full text-white"
+                                        >
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="mr-2 h-5 w-5">
                                             <title>Email</title>
                                             <path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"></path>
                                             <path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"></path>
                                         </svg>
                                         Login with Email
-                                    </Button>
+                                        </Button>
+
                                 </div>
 
                                 {/* Divider */}
