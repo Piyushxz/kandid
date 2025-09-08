@@ -26,7 +26,7 @@ export function Header({ className, collapsed, setCollapsed }: HeaderProps) {
   }
 
   return (
-    <header className={cn("bg-background px-6 py-4", className)}>
+    <header className={cn("bg-gray-50 px-6 py-4", className)}>
       <div className="flex items-center space-x-2">
         <Button
           variant="ghost"
