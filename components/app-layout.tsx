@@ -25,7 +25,7 @@ export function AppLayout({ children, className }: AppLayoutProps) {
         <Header collapsed={sidebarCollapsed} setCollapsed={setSidebarCollapsed} />
         
         {/* Main Content */}
-        <main className={cn("flex-1 ", className)}>
+        <main className={cn("flex-1 overflow-y-auto", className)}>
           {children}
         </main>
       </div>

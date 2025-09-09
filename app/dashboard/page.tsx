@@ -2,9 +2,7 @@
 
 import { useSession } from "@/lib/auth-client";
 import { AppLayout } from "@/components/app-layout";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Users, Megaphone, TrendingUp, DollarSign } from "lucide-react";
+
 export default function DashboardPage() {
   const { 
     data: session, 
@@ -36,14 +34,14 @@ export default function DashboardPage() {
           {/* Campaigns Section */}
           <div className="mb-8">
             <div className="bg-white border rounded-lg h-64 p-4">
-            <h2 className="text-xl font-semibold mb-4">Campaigns</h2>
+            <h2 className="text-xl font-semibold tracking-tight mb-4">Campaigns</h2>
             </div>
           </div>
 
           {/* LinkedIn Accounts Section */}
           <div>
             <div className="bg-white border rounded-lg h-64 p-4">
-            <h2 className="text-xl font-semibold mb-4">LinkedIn Accounts</h2>
+            <h2 className="text-xl font-semibold tracking-tight mb-4">LinkedIn Accounts</h2>
             </div>
           </div>
         </div>
@@ -51,7 +49,7 @@ export default function DashboardPage() {
         {/* Right Section */}
         <div className="w-1/2 p-6 ">
           <div className="bg-white border rounded-lg h-full">
-            <h2 className="text-xl font-semibold p-4 pb-2">Recent Activity</h2>
+            <h2 className="text-xl font-semibold tracking-tight p-4 pb-2">Recent Activity</h2>
             <div className="px-4 pb-4 h-full">
             </div>
           </div>

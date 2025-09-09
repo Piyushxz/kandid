@@ -48,11 +48,6 @@ const navigation = [
     href: "/campaigns",
     icon: Megaphone,
   },
-  {
-    name: "Settings",
-    href: "/settings",
-    icon: Settings,
-  },
 ]
 
 export function Sidebar({ className, collapsed, setCollapsed }: SidebarProps) {
@@ -144,10 +139,6 @@ export function Sidebar({ className, collapsed, setCollapsed }: SidebarProps) {
             <DropdownMenuItem>
               <User className="mr-2 h-4 w-4" />
               Profile
-            </DropdownMenuItem>
-            <DropdownMenuItem>
-              <Settings className="mr-2 h-4 w-4" />
-              Settings
             </DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={handleLogout}>
